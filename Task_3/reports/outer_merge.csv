@@ -1,0 +1,10 @@
+id,name,department,salary,city
+5.0,Karthik,Finance,90000.0,Mumbai
+2.0,Priya,HR,52000.0,Chennai
+8.0,Anitha,HR,48000.0,Mumbai
+3.0,Rahul,IT,60000.0,Bangalore
+4.0,Divya,IT,52000.0,Chennai
+7.0,Suresh,IT,68000.0,Chennai
+,,Marketing,,
+1.0,Arun,Sales,30000.0,Chennai
+6.0,Meena,Sales,52000.0,Bangalore
